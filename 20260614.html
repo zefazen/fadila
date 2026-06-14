@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- 
+  Made with 💌 by Rayys!
+  
+  Blog: feeldream.id
+  Instagram: @rayyarrr
+  TikTok: @feelthisray
+  Email: rayyar73@gmail.com
+-->
+<html lang="en">
+  <!-- CDN ======================================================= -->
+  <script src="https://unpkg.com/typeit@8.7.0/dist/index.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.19/dist/sweetalert2.all.min.js"></script>
+  <script src="https://kit.fontawesome.com/4f3ce16e3e.js" crossorigin="anonymous"></script>
+<head>
+  <title>Tetap semangat!</title>
+  <meta name="description" content="Apapun yang lagi diusahakan sekarang, semoga selalu dilancarkan yaa.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=1, minimum-scale=1, maximum-scale=5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#ecc4d7">
+  <meta name="msapplication-TileColor" content="#ecc4d7">
+  <meta name="msapplication-TileImage" content="https://cdn-icons-png.flaticon.com/512/7700/7700825.png">
+  <meta content='IE=edge' http-equiv='X-UA-Compatible'/>
+  <meta charset='UTF-8'/>
+  <!-- CSS ======================================================= -->
+  <link rel="stylesheet" href="./assets/css/20260614.css" type="text/css"/>
+  <!-- OpenGraph-Facebook ======================================== -->
+	<meta property="og:url" content="https://fadila.pages.dev/20260614">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tetap semngat!">
+  <meta property="og:description" content="Apapun yang lagi diusahakan sekarang, semoga selalu dilancarkan yaa.">
+  <meta property="og:image" content="https://fadila.pages.dev/assets/img/opengraph-20260614.JPG">
+  <!-- OpenGraph-Twitter ========================================= -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:domain" content="fadila.pages.dev">
+  <meta property="twitter:url" content="https://fadila.pages.dev/20260614">
+  <meta name="twitter:title" content="Tetap semngat!">
+  <meta name="twitter:description" content="Apapun yang lagi diusahakan sekarang, semoga selalu dilancarkan yaa.">
+  <meta name="twitter:image" content="https://fadila.pages.dev/assets/img/opengraph-20260614.JPG">
+  <!-- Google-Fonts ============================================== -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sono:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nerko+One&display=swap" rel="stylesheet">
+  <!-- Favicons ================================================== -->
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌟</text></svg>">
+</head>
+<body>
+  <p id="counter"></p>
+  <audio src="./assets/audio/melody2.mp3" id="linkmp3" class="sembunyi"></audio>
+  <div id="bodyblur"><img src="./assets/img/wall-jalanan-01.JPEG" id="wallpaper"/></div>
+
+  <div id='Content'>
+    <div id="ftAwal"><img src="./assets/sticker/panda/hearthappy.gif" id="ftoAwal"/></div>
+    <div id="loveIn"><span class="lovein">&#10084;</span></div>
+    <p id="ket">Sentuh LOVEnya!</p>
+
+    <div class="kumpulanstiker">
+      <img src="./assets/sticker/panda/bwa2.gif" id="fotostiker"/>
+      <img src="./assets/sticker/panda/ketawa2.gif" id="fotostiker1"/>
+      <img src="./assets/sticker/panda/mikir.gif" id="fotostiker2"/>
+      <img src="./assets/sticker/panda/pusn.gif" id="fotostiker3"/>
+    </div>
+     
+    <div class="kumpulanwp" class="sembunyi">
+      <img src="./assets/img/wall-jalanan-02.JPEG" id="wallpaper2"/>
+      <img src="./assets/img/wall-jalanan-03.JPEG" id="wallpaper3"/>
+      <img src="./assets/img/wall-jalanan-04.JPEG" id="wallpaper4"/>
+    </div>
+     
+    <div><div id='pergeseran'> 	
+      <p><b><span>haiii fadilaa</span></b></p>
+      <p><b><span>semoga harimu menyenangkan!</span></b></p>
+      <p><b><span>ada pesan spesial nih, baca sampai habis yaa.. ^^</span></b></p>
+      <p><b><span>buka di sini 👉💌</span></b></p>
+    </div></div>
+    <p id="ketgeser">Klik untuk Geser!</p>
+
+    <div><blockquote id='bq'>
+      <p id="kalimat">Semangat untuk hari ini dan hari-harimu selanjutnya yaa 💐<br><br>Tetaplah jadi dirimu sendiri seperti yang selama ini aku kenal, yang sekarang selalu jadi alasan semangatku<br><br>Jangan pernah menjauh, jangan pernah pergi, dan pastinya jangan pindah ke lain hati 😆<br><br>Hehehe~ 🏃</p>
+      <p id="pesanAkhir">Sehat selalu manusia favoritkuu 🫶💖</p>
+      <button onclick="balasWa()">Balas Surat</button>
+    </blockquote></div>
+  </div>
+  <script>
+    const body = document.querySelector("body"); const iniwp = [];iden = 1; iniwp[1] = wallpaper.src; iniwp[2] = wallpaper2.src; iniwp[3] = wallpaper3.src; iniwp[4] = wallpaper4.src; katakata = kalimat.innerHTML;pesanAkhir2 = pesanAkhir.innerHTML;kalimat.innerHTML = "";pesanAkhir.innerHTML=""; const swalst = Swal.mixin({timer: 2500, allowOutsideClick: false, showConfirmButton: false, timerProgressBar: true, imageHeight: 90,}); audio = new Audio('' + linkmp3.src); ftganti=0;fungsi=0;fungsiAwal=0;deffotostiker=fotostiker.src;function berjatuhan() {const heart = document.createElement("div"); heart.className = "fas fa-heart"; heart.style.left = (Math.random() * 90)+"vw"; heart.style.animationDuration = (Math.random()*3)+2+"s"; body.appendChild(heart);} setInterval(function name(params) {var heartArr = document.querySelectorAll(".fa-heart"); if (heartArr.length > 100) {heartArr[0].remove()}},100);Content.style = "opacity:1;margin-top:14vh"; const swals = Swal.mixin({allowOutsideClick: false, cancelButtonColor: '#FF0040', imageHeight: 80,});
+  </script>
+  <script src="./assets/js/20260614.js"></script>
+</body>
+</html>
